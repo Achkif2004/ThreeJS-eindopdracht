@@ -1,0 +1,48 @@
+name: Bug
+description: Een fout of onverwacht gedrag melden
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Meld alleen één bug per issue en geef voldoende informatie om deze te reproduceren.
+
+  - type: textarea
+    id: probleem
+    attributes:
+      label: Probleem
+      description: Wat gaat er mis?
+      placeholder: Beschrijf het onverwachte gedrag...
+    validations:
+      required: true
+
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Stappen om te reproduceren
+      description: Geef de exacte stappen.
+      placeholder: |
+        1. Ga naar ...
+        2. Klik op ...
+        3. Zie de fout ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Verwacht gedrag
+      description: Wat zou er volgens jou moeten gebeuren?
+    validations:
+      required: true
+
+  - type: textarea
+    id: omgeving
+    attributes:
+      label: Omgeving
+      description: Browser, besturingssysteem of andere relevante details.
+      placeholder: Chrome 120 op Windows 11
+    validations:
+      required: false

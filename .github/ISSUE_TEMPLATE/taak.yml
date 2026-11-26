@@ -1,0 +1,38 @@
+name: Taak
+description: Nieuw werk, verbetering of feature melden
+title: "[Taak]: "
+labels:
+  - taak
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschrijf duidelijk welk werk moet worden uitgevoerd.
+
+  - type: textarea
+    id: omschrijving
+    attributes:
+      label: Omschrijving
+      description: Wat moet er worden gebouwd of aangepast?
+      placeholder: Beschrijf het doel van de taak...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptatiecriteria
+    attributes:
+      label: Acceptatiecriteria
+      description: Wanneer is deze taak klaar?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra informatie
+      description: Voeg screenshots, links of andere relevante informatie toe.
+    validations:
+      required: false
